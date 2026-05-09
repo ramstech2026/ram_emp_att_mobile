@@ -1,14 +1,14 @@
 {
   "expo": {
     "name": "myRams",
-    "slug": "myRams",
-    "version": "1.0.0",
+    "slug": "myrams",
+    "version": "1.0.1",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/rams-icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/rams-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -17,13 +17,20 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/rams-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.sriram123choco.myrams"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/rams-icon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9828de5c-3768-4431-a633-238ca0cfd485"
+      }
+    },
+    "owner": "sriram123choco"
   }
 }
